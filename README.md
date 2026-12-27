@@ -67,7 +67,7 @@ curl -s ״http://127.0.0.1:8000/api/search/text?q=bicycle&top_k=5"
 ### Image search
 ```bash
 curl -s -X POST "http://127.0.0.1:8000/api/search/image" \
-  -F "file=@path/to/query.jpg" \
+  -F "file=@docs/ui-text-search.png" \
   -F "top_k=5"
 ```
 
