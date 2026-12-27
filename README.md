@@ -61,7 +61,7 @@ Wait for `Application startup complete.`, then open `[http://127.0.0.1:8000](htt
 ## Example API Usage
 ### Text search
 ```bash
-curl -s "http://127.0.0.1:8000/api/search/text?q=bicycle&top_k=5"
+curl -s ״http://127.0.0.1:8000/api/search/text?q=bicycle&top_k=5"
 ```
 
 ### Image search
@@ -73,8 +73,8 @@ curl -s -X POST "http://127.0.0.1:8000/api/search/image" \
 
 ## Sample Screenshots
 Add 2–3 screenshots under `docs/` and reference them here:
-- Text search UI: `![Text Search](docs/ui-text-search.png)`
-- Image search UI: `![Image Search](docs/ui-image-search.png)`
+- Text search UI: ![Text Search](docs/ui-text-search.png)
+- Image search UI: ![Image Search](docs/ui-image-search.png)
 
 ## Docker (Optional)
 ```bash
